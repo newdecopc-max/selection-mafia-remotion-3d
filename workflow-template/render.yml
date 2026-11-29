@@ -1,0 +1,54 @@
+name: Remotion + Three.js 3D Cloud Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Remotion Composition ID"
+        required: true
+        default: "MpscPowerLadder3D"
+  push:
+    branches:
+      - main
+
+jobs:
+  render-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install System Dependencies (FFmpeg, Fonts & Headless WebGL libs)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libdrm2 \
+            libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2t64
+
+      - name: Install Node Packages
+        run: npm install
+
+      - name: Ensure Browser Ready for Remotion + Three.js (SWANGLE WebGL)
+        run: npx remotion browser ensure
+
+      - name: Render 1080x1920 3D Video MP4
+        run: |
+          COMP="${{ github.event.inputs.composition || 'MpscPowerLadder3D' }}"
+          npx remotion render src/index.ts "$COMP" out/selection_mafia_3d_final.mp4 \
+            --gl=swangle \
+            --codec=h264 \
+            --crf=18
+
+      - name: Upload Rendered MP4 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: selection-mafia-3d-video
+          path: out/selection_mafia_3d_final.mp4
+          retention-days: 14
