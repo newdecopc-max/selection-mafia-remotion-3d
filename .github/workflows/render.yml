@@ -6,7 +6,7 @@ on:
       composition:
         description: "Remotion Composition ID"
         required: true
-        default: "MpscPowerLadder3D"
+        default: "MpscDocumentaryV4"
       props_file:
         description: "Optional JSON props file path"
         required: false
@@ -45,7 +45,7 @@ jobs:
       - name: Render 1080x1920 3D Video MP4
         run: |
           mkdir -p out
-          COMP="${{ github.event.inputs.composition || 'MpscPowerLadder3D' }}"
+          COMP="${{ github.event.inputs.composition || 'MpscDocumentaryV4' }}"
           PROPS="${{ github.event.inputs.props_file }}"
           if [ -n "$PROPS" ] && [ -f "$PROPS" ]; then
             npx remotion render src/index.ts "$COMP" out/selection_mafia_3d_final.mp4 \
