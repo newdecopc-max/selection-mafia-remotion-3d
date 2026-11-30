@@ -129,13 +129,13 @@ export const MpscDocumentaryV4: React.FC = () => {
   const b6 = beats[6]; // outro
 
   // Sub-cut split points aligned naturally with narration cadence
-  const b0Split = 3.2;
-  const b2Mid1 = b2.start + 3.0; // real typing -> clerk cutout
-  const b2Mid2 = b2.start + 6.0; // clerk cutout -> GST flowchart
+  const b0Split = b0.duration * 0.36;
+  const b2Mid1 = b2.start + b2.duration * 0.28; // real typing -> clerk cutout
+  const b2Mid2 = b2.start + b2.duration * 0.56; // clerk cutout -> GST flowchart
   const b3Mid = b3.start + b3.duration * 0.46; // Excise -> PSI/STI split
   const b4Mid = b4.start + b4.duration * 0.54; // Map -> Mantralaya bright reveal
-  const b5Mid1 = b5.start + 3.8; // District Map -> Collectorate SUV
-  const b5Mid2 = b5.start + 6.9; // Collectorate SUV -> 3D Summit Orbit
+  const b5Mid1 = b5.start + b5.duration * 0.40; // District Map -> Collectorate SUV
+  const b5Mid2 = b5.start + b5.duration * 0.72; // Collectorate SUV -> 3D Summit Orbit
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#040712", fontFamily, color: "#FFFFFF" }}>

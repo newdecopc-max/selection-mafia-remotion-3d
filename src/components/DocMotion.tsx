@@ -227,24 +227,24 @@ export const GazetteDocReveal: React.FC = () => {
           <span style={{ fontSize: 44, fontWeight: 900, color: "#FFD700" }}>2.82X JUMP</span>
         </div>
 
-        {/* Slam Stamp */}
+        {/* Slam Stamp placed cleanly below-right of the black callout bar without touching text */}
         {frame >= 72 && (
           <div
             style={{
               position: "absolute",
-              right: 28,
-              top: 155,
-              border: "7px solid #DC2626",
+              right: 26,
+              bottom: -24,
+              border: "6px solid #DC2626",
               color: "#DC2626",
-              padding: "8px 22px",
+              padding: "8px 20px",
               borderRadius: 14,
-              fontSize: 30,
+              fontSize: 25,
               fontWeight: 900,
               letterSpacing: 2,
-              background: "rgba(255,255,255,0.92)",
-              transform: `rotate(-9deg) scale(${interpolate(stampPop, [0, 1], [1.9, 1.0])})`,
+              background: "rgba(255,255,255,0.96)",
+              transform: `rotate(-6deg) scale(${interpolate(stampPop, [0, 1], [1.85, 1.0])})`,
               opacity: Math.min(1, stampPop),
-              boxShadow: "0 10px 24px rgba(0,0,0,0.35)",
+              boxShadow: "0 10px 26px rgba(0,0,0,0.45)",
             }}
           >
             SAME PORTAL • MPSC
@@ -448,9 +448,9 @@ export const RaidDossierStamp: React.FC = () => {
         }}
       >
         <div style={{ fontSize: 22, fontWeight: 900, letterSpacing: 2, color: "#FBBF24" }}>
-          STEP 03 • UNIFORM FIELD POWER • S-12
+          STEP 03 • UNIFORM POWER • S-12
         </div>
-        <div style={{ fontSize: 60, fontWeight: 900, color: "#FFFFFF", marginTop: 8 }}>
+        <div style={{ fontSize: 58, fontWeight: 900, color: "#FFFFFF", marginTop: 22 }}>
           दुय्यम निरीक्षक (Excise)
         </div>
         <div style={{ fontSize: 30, fontWeight: 700, color: "#FCD34D", marginBottom: 24 }}>
@@ -474,22 +474,22 @@ export const RaidDossierStamp: React.FC = () => {
           <div style={{ fontSize: 50, fontWeight: 900, color: "#FBBF24" }}>₹32,000</div>
         </div>
 
-        {/* Red Slam Ink Stamp */}
+        {/* Red Slam Ink Stamp placed cleanly above the title in top-right reserve area */}
         {frame >= 14 && (
           <div
             style={{
               position: "absolute",
-              right: 36,
-              top: 32,
-              border: "7px solid #EF4444",
+              right: 26,
+              top: 18,
+              border: "6px solid #EF4444",
               color: "#EF4444",
-              background: "rgba(24,5,10,0.9)",
-              padding: "8px 22px",
-              borderRadius: 14,
-              fontSize: 28,
+              background: "rgba(24,5,10,0.95)",
+              padding: "6px 18px",
+              borderRadius: 12,
+              fontSize: 24,
               fontWeight: 900,
               letterSpacing: 2,
-              transform: `rotate(-8deg) scale(${interpolate(stampScale, [0, 1], [1.9, 1.0])})`,
+              transform: `rotate(-6deg) scale(${interpolate(stampScale, [0, 1], [1.85, 1.0])})`,
               boxShadow: "0 12px 30px rgba(239,68,68,0.4)",
             }}
           >
@@ -628,6 +628,13 @@ export const MaharashtraMapScene: React.FC<{
             </radialGradient>
           </defs>
           <rect width="830" height="330" rx="20" fill="#0B1222" />
+          {/* Vox Lat/Long Topographic Grid */}
+          {[75, 150, 225, 300, 375, 450, 525, 600, 675, 750].map((gx) => (
+            <line key={`vx-${gx}`} x1={gx} y1="0" x2={gx} y2="330" stroke="#1E293B" strokeWidth="1" />
+          ))}
+          {[65, 130, 195, 260].map((gy) => (
+            <line key={`hz-${gy}`} x1="0" y1={gy} x2="830" y2={gy} stroke="#1E293B" strokeWidth="1" />
+          ))}
           <circle cx="415" cy="165" r="190" fill="url(#mapGlow)" />
 
           {/* Stylized Maharashtra Silhouette Polygon */}
@@ -649,15 +656,24 @@ export const MaharashtraMapScene: React.FC<{
             strokeDashoffset={380 * (1 - routeDraw)}
           />
 
-          {/* Hubs: Pune, Nashik, Nagpur */}
-          <circle cx="255" cy="195" r="7" fill="#38BDF8" />
-          <text x="255" y="220" textAnchor="middle" fill="#94A3B8" fontSize="17" fontWeight="800">PUNE</text>
+          {/* Major Administrative Division Hubs */}
+          <circle cx="255" cy="195" r="6" fill="#38BDF8" />
+          <text x="255" y="219" textAnchor="middle" fill="#94A3B8" fontSize="15" fontWeight="800">PUNE</text>
 
-          <circle cx="268" cy="118" r="7" fill="#38BDF8" />
-          <text x="268" y="102" textAnchor="middle" fill="#94A3B8" fontSize="17" fontWeight="800">NASHIK</text>
+          <circle cx="268" cy="118" r="6" fill="#38BDF8" />
+          <text x="268" y="102" textAnchor="middle" fill="#94A3B8" fontSize="15" fontWeight="800">NASHIK</text>
 
-          <circle cx="645" cy="105" r="7" fill="#38BDF8" />
-          <text x="645" y="90" textAnchor="middle" fill="#94A3B8" fontSize="17" fontWeight="800">NAGPUR</text>
+          <circle cx="410" cy="148" r="6" fill="#38BDF8" />
+          <text x="410" y="132" textAnchor="middle" fill="#94A3B8" fontSize="14" fontWeight="800">SAMBHAJINAGAR</text>
+
+          <circle cx="235" cy="258" r="6" fill="#38BDF8" />
+          <text x="235" y="278" textAnchor="middle" fill="#94A3B8" fontSize="14" fontWeight="800">KOLHAPUR</text>
+
+          <circle cx="545" cy="112" r="6" fill="#38BDF8" />
+          <text x="545" y="96" textAnchor="middle" fill="#94A3B8" fontSize="14" fontWeight="800">AMRAVATI</text>
+
+          <circle cx="645" cy="105" r="6" fill="#38BDF8" />
+          <text x="645" y="88" textAnchor="middle" fill="#94A3B8" fontSize="15" fontWeight="800">NAGPUR</text>
 
           {isAso ? (
             <>
@@ -671,22 +687,22 @@ export const MaharashtraMapScene: React.FC<{
             </>
           ) : (
             <>
-              {/* Multi-District Command Pings */}
+              {/* Multi-District Command Pings across all divisions */}
               {[
                 [172, 178],
                 [255, 195],
-                [395, 152],
-                [520, 145],
+                [410, 148],
+                [545, 112],
                 [645, 105],
               ].map(([cx, cy], idx) => (
                 <g key={idx}>
-                  <circle cx={cx} cy={cy} r={10 + pulse * 24} fill="none" stroke="#00E676" strokeWidth="2.5" opacity={1 - pulse} />
-                  <circle cx={cx} cy={cy} r="8" fill="#FFD700" />
+                  <circle cx={cx} cy={cy} r={10 + pulse * 22} fill="none" stroke="#00E676" strokeWidth="2.5" opacity={1 - pulse} />
+                  <circle cx={cx} cy={cy} r="7" fill="#FFD700" />
                 </g>
               ))}
-              <rect x="335" y="252" width="380" height="46" rx="12" fill="#064E3B" stroke="#00E676" strokeWidth="2.5" />
-              <text x="525" y="282" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900">
-                DISTRICT COLLECTORATE • IAS TRACK
+              <rect x="380" y="264" width="420" height="46" rx="12" fill="#064E3B" stroke="#00E676" strokeWidth="2.5" />
+              <text x="590" y="294" textAnchor="middle" fill="#FFFFFF" fontSize="21" fontWeight="900">
+                36 DISTRICTS • IAS PROMOTION TRACK
               </text>
             </>
           )}
@@ -845,7 +861,7 @@ export const OutroBrandCard: React.FC = () => {
   const sweepX = interpolate(Math.max(0, Math.min(1, (frame - 12) / 34)), [0, 1], [-500, 1100]);
 
   return (
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 120 }}>
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 230 }}>
       <div
         style={{
           width: 900,
