@@ -2,11 +2,21 @@ import React from "react";
 import { Composition } from "remotion";
 import { MpscPowerLadder3D } from "./MpscPowerLadder3D";
 import { MpscDocumentaryV4 } from "./MpscDocumentaryV4";
+import { RrbSmartSyllabusV4 } from "./RrbSmartSyllabusV4";
 import { DOC_TIMING } from "./docTiming";
+import { RRB_TIMING } from "./rrbTiming";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="RrbSmartSyllabusV4"
+        component={RrbSmartSyllabusV4}
+        durationInFrames={RRB_TIMING.total_frames}
+        fps={RRB_TIMING.fps}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="MpscDocumentaryV4"
         component={MpscDocumentaryV4}
