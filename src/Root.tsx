@@ -3,12 +3,22 @@ import { Composition } from "remotion";
 import { MpscPowerLadder3D } from "./MpscPowerLadder3D";
 import { MpscDocumentaryV4 } from "./MpscDocumentaryV4";
 import { RrbSmartSyllabusV4 } from "./RrbSmartSyllabusV4";
+import { RrbSmartSyllabusV5 } from "./RrbSmartSyllabusV5";
 import { DOC_TIMING } from "./docTiming";
 import { RRB_TIMING } from "./rrbTiming";
+import { RRB_V5_TIMING } from "./rrbV5Timing";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="RrbSmartSyllabusV5"
+        component={RrbSmartSyllabusV5}
+        durationInFrames={RRB_V5_TIMING.total_frames}
+        fps={RRB_V5_TIMING.fps}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="RrbSmartSyllabusV4"
         component={RrbSmartSyllabusV4}
