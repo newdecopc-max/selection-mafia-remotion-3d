@@ -6,7 +6,7 @@ on:
       composition:
         description: "Remotion Composition ID"
         required: true
-        default: "RrbSmartSyllabusV5"
+        default: "MpscGroupCRealityV5"
       props_file:
         description: "Optional JSON props file path"
         required: false
@@ -45,7 +45,7 @@ jobs:
       - name: Render 1080x1920 3D Video MP4
         run: |
           mkdir -p out
-          COMP="${{ github.event.inputs.composition || 'RrbSmartSyllabusV5' }}"
+          COMP="${{ github.event.inputs.composition || 'MpscGroupCRealityV5' }}"
           PROPS="${{ github.event.inputs.props_file }}"
           if [ -n "$PROPS" ] && [ -f "$PROPS" ]; then
             npx remotion render src/index.ts "$COMP" out/selection_mafia_3d_final.mp4 \
