@@ -153,9 +153,9 @@ export const MpscGroupCRealityV5: React.FC = () => {
         <OpticalTransitionFlash />
       </Sequence>
 
-      {/* ── BEAT 2B: 3D Funnel Continuation + 4-Tier Reality Breakdown ── */}
+      {/* ── BEAT 2B: 4-Tier Reality Breakdown over Cinema Still ── */}
       <Sequence from={fStart(b2Mid)} durationInFrames={fDur(b2Mid, b3.start)}>
-        <MpscFunnel3D durationInFrames={fDur(b2Mid, b3.start)} />
+        <CinemaPhotoLayer src="broll/hook_study.jpg" zoomFrom={1.04} zoomTo={1.15} panXFrom={14} panXTo={-14} brightness={0.42} shakeOnEntry />
         <FunnelTierOverlay />
         <OpticalTransitionFlash />
       </Sequence>
