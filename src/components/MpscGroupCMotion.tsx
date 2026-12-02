@@ -386,3 +386,92 @@ export const CadresGatewayGrid: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+export const MaharashtraGroupCMapCard: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 14, stiffness: 115 } });
+  const pulse = (frame % 30) / 30;
+  const routeDraw = Easing.out(Easing.cubic)(Math.min(1, frame / 35));
+  const accent = "#A78BFA";
+
+  const nodes = [
+    { x: 172, y: 178, name: "MUMBAI" },
+    { x: 255, y: 195, name: "PUNE" },
+    { x: 268, y: 118, name: "NASHIK" },
+    { x: 410, y: 148, name: "SAMBHAJINAGAR" },
+    { x: 545, y: 112, name: "AMRAVATI" },
+    { x: 645, y: 105, name: "NAGPUR" },
+  ];
+
+  return (
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 200 }}>
+      <div
+        style={{
+          width: 900,
+          background: "rgba(7, 11, 24, 0.90)",
+          borderRadius: 28,
+          border: `3px solid ${accent}`,
+          padding: "28px 34px",
+          boxShadow: "0 32px 80px rgba(0,0,0,0.92)",
+          transform: `scale(${0.9 + 0.1 * enter})`,
+        }}
+      >
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+          <div>
+            <div style={{ fontSize: 22, fontWeight: 900, letterSpacing: 2, color: accent }}>
+              ALL MAHARASHTRA • ADVT 017/2026
+            </div>
+            <div style={{ fontSize: 48, fontWeight: 900, color: "#FFFFFF", marginTop: 4 }}>
+              MPSC Group-C Network
+            </div>
+          </div>
+          <div style={{ textAlign: "right" }}>
+            <div style={{ fontSize: 20, fontWeight: 800, color: "#CBD5E1" }}>COMBINED</div>
+            <div style={{ fontSize: 46, fontWeight: 900, color: "#00E676" }}>
+              27 CADRES
+            </div>
+          </div>
+        </div>
+
+        <svg width="830" height="330" viewBox="0 0 830 330" style={{ marginTop: 14 }}>
+          <rect width="830" height="330" rx="20" fill="#0B1222" />
+          {[75, 150, 225, 300, 375, 450, 525, 600, 675, 750].map((gx) => (
+            <line key={`vx-${gx}`} x1={gx} y1="0" x2={gx} y2="330" stroke="#1E293B" strokeWidth="1" />
+          ))}
+          {[65, 130, 195, 260].map((gy) => (
+            <line key={`hz-${gy}`} x1="0" y1={gy} x2="830" y2={gy} stroke="#1E293B" strokeWidth="1" />
+          ))}
+          <path
+            d="M145 145 L175 88 L265 68 L395 56 L545 48 L675 68 L725 110 L690 170 L610 198 L495 225 L365 248 L245 288 L178 272 L150 205 Z"
+            fill="#131F38"
+            stroke={accent}
+            strokeWidth="3.5"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M172 178 Q315 115 445 145 T645 105"
+            fill="none"
+            stroke="#FFD700"
+            strokeWidth="4"
+            strokeDasharray="380"
+            strokeDashoffset={380 * (1 - routeDraw)}
+          />
+          {nodes.map((n) => (
+            <g key={n.name}>
+              <circle cx={n.x} cy={n.y} r={10 + pulse * 18} fill="none" stroke="#00E676" strokeWidth="2" opacity={1 - pulse} />
+              <circle cx={n.x} cy={n.y} r="7" fill="#FFD700" />
+              <text x={n.x} y={n.y - 14} textAnchor="middle" fill="#E2E8F0" fontSize="14" fontWeight="900">
+                {n.name}
+              </text>
+            </g>
+          ))}
+        </svg>
+
+        <div style={{ textAlign: "center", fontSize: 26, fontWeight: 800, color: "#E2E8F0", marginTop: 12 }}>
+          एक Combined Prelims Score ➔ राज्यभरात 16,717 Posts ची संधी!
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};

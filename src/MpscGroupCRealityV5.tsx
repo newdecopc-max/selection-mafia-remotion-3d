@@ -17,7 +17,6 @@ import {
   CinemaPhotoLayer,
   DocHudOverlay,
   KineticCaptions,
-  MaharashtraMapScene,
   OpticalTransitionFlash,
   OutroBrandCard,
   RealVideoLayer,
@@ -28,6 +27,7 @@ import {
   CorrigendumExpansionCard,
   ExamTimerHud,
   FunnelTierOverlay,
+  MaharashtraGroupCMapCard,
   MythRealityQuestionCard,
   ShockNumbersHook,
 } from "./components/MpscGroupCMotion";
@@ -174,10 +174,10 @@ export const MpscGroupCRealityV5: React.FC = () => {
         <OpticalTransitionFlash />
       </Sequence>
 
-      {/* ── BEAT 4A: Maharashtra Cadre Map ── */}
+      {/* ── BEAT 4A: Maharashtra Group-C Network Map ── */}
       <Sequence from={fStart(b4.start)} durationInFrames={fDur(b4.start, b4Mid)}>
         <CinemaPhotoLayer src="broll/s16_mantralaya.jpg" zoomFrom={1.0} zoomTo={1.12} brightness={0.48} shakeOnEntry />
-        <MaharashtraMapScene mode="mantralaya" />
+        <MaharashtraGroupCMapCard />
         <OpticalTransitionFlash />
       </Sequence>
 
