@@ -11,9 +11,6 @@ on:
         description: "Optional JSON props file path"
         required: false
         default: ""
-  push:
-    branches:
-      - main
 
 jobs:
   render-video:

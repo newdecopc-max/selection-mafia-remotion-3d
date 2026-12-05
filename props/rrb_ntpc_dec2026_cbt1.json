@@ -1,0 +1,631 @@
+{
+  "audioFile": "rrb_ntpc_dec2026_cbt1_master.mp3",
+  "total_duration": 41.0075,
+  "fps": 30,
+  "total_frames": 1230,
+  "scene3d_theme": "track",
+  "bg_hook": "broll/rrb_book_chaos.jpg",
+  "bg_stats": "broll/clock_1080.mp4",
+  "bg_highlights": "broll/rrb_train_dusk.jpg",
+  "bg_outro": "broll/rrb_officer_sunrise.jpg",
+  "hook_card": {
+    "badge": "RRB NTPC • CEN 06/2026",
+    "top_label": "GRADUATE CBT-1 EXAM DATES",
+    "top_value": "23–31 DEC",
+    "bottom_label": "REVISED GRADUATE VACANCIES",
+    "bottom_value": "3,548 SEATS"
+  },
+  "stats_grid": {
+    "kicker": "VERIFIED EXAM TIMELINE",
+    "items": [
+      {
+        "label": "CBT-1 DATES",
+        "value": "23–31 DEC",
+        "color": "#FFD700"
+      },
+      {
+        "label": "CITY SLIP",
+        "value": "~13 DEC",
+        "color": "#38BDF8"
+      },
+      {
+        "label": "ADMIT CARD",
+        "value": "~19 DEC",
+        "color": "#00E676"
+      },
+      {
+        "label": "PORTAL",
+        "value": "RRBCDG",
+        "color": "#A78BFA"
+      }
+    ]
+  },
+  "scene3d_banner": {
+    "kicker": "FINAL SPRINT ROADMAP",
+    "title": "SPEED + ACCURACY LOCK",
+    "accent": "#00E676"
+  },
+  "highlights_card": {
+    "kicker": "LAST-DAYS ACTION PLAN",
+    "items": [
+      {
+        "title": "Mock + Timer",
+        "sub": "90 Min CBT Mode",
+        "color": "#38BDF8"
+      },
+      {
+        "title": "GA + Science",
+        "sub": "40 Marks High ROI",
+        "color": "#34D399"
+      },
+      {
+        "title": "Negative Check",
+        "sub": "Avoid 1/3rd Trap",
+        "color": "#FBBF24"
+      },
+      {
+        "title": "City Intimation",
+        "sub": "Check rrbcdg.gov.in",
+        "color": "#FB7185"
+      }
+    ]
+  },
+  "outro_banner": {
+    "kicker": "COMMENT: NTPC",
+    "title": "CHECKLIST & UPDATES ON TELEGRAM",
+    "accent": "#FF6B00"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "chapter": "CBT-1 DATES OUT",
+      "accent": "#FF3D00",
+      "start": 0.0,
+      "end": 8.4036,
+      "duration": 8.4036,
+      "beat_idx": 0
+    },
+    {
+      "id": "stats",
+      "chapter": "OFFICIAL SCHEDULE",
+      "accent": "#FBBF24",
+      "start": 8.4036,
+      "end": 17.8046,
+      "duration": 9.401,
+      "beat_idx": 1
+    },
+    {
+      "id": "scene3d",
+      "chapter": "3D SPRINT TRACK",
+      "accent": "#00E676",
+      "start": 17.8046,
+      "end": 26.3381,
+      "duration": 8.5335,
+      "beat_idx": 2
+    },
+    {
+      "id": "highlights",
+      "chapter": "ACTION CHECKLIST",
+      "accent": "#A78BFA",
+      "start": 26.3381,
+      "end": 33.2473,
+      "duration": 6.9092,
+      "beat_idx": 3
+    },
+    {
+      "id": "outro",
+      "chapter": "SELECTION MAFIA",
+      "accent": "#FF6B00",
+      "start": 33.2473,
+      "end": 41.0075,
+      "duration": 7.7602,
+      "beat_idx": 4
+    }
+  ],
+  "words": [
+    {
+      "text": "RRB",
+      "start": 0.0,
+      "end": 0.4054,
+      "beat_idx": 0
+    },
+    {
+      "text": "NTPC",
+      "start": 0.5624,
+      "end": 0.7641,
+      "beat_idx": 0
+    },
+    {
+      "text": "Graduate",
+      "start": 0.8993,
+      "end": 1.1011,
+      "beat_idx": 0
+    },
+    {
+      "text": "CBT-1",
+      "start": 1.2315,
+      "end": 1.6518,
+      "beat_idx": 0
+    },
+    {
+      "text": "Dates",
+      "start": 1.9018,
+      "end": 2.1675,
+      "beat_idx": 0
+    },
+    {
+      "text": "Out:",
+      "start": 2.2877,
+      "end": 2.5038,
+      "beat_idx": 0
+    },
+    {
+      "text": "23",
+      "start": 2.6409,
+      "end": 2.8221,
+      "beat_idx": 0
+    },
+    {
+      "text": "से",
+      "start": 2.9579,
+      "end": 3.1965,
+      "beat_idx": 0
+    },
+    {
+      "text": "31",
+      "start": 3.3933,
+      "end": 3.5129,
+      "beat_idx": 0
+    },
+    {
+      "text": "December",
+      "start": 3.6934,
+      "end": 3.9829,
+      "beat_idx": 0
+    },
+    {
+      "text": "2026",
+      "start": 4.154,
+      "end": 4.3954,
+      "beat_idx": 0
+    },
+    {
+      "text": "—",
+      "start": 4.5391,
+      "end": 4.9034,
+      "beat_idx": 0
+    },
+    {
+      "text": "अब",
+      "start": 5.1983,
+      "end": 5.586,
+      "beat_idx": 0
+    },
+    {
+      "text": "एक",
+      "start": 5.7297,
+      "end": 6.08,
+      "beat_idx": 0
+    },
+    {
+      "text": "दिन",
+      "start": 6.4778,
+      "end": 6.8361,
+      "beat_idx": 0
+    },
+    {
+      "text": "भी",
+      "start": 6.9389,
+      "end": 7.1617,
+      "beat_idx": 0
+    },
+    {
+      "text": "Waste",
+      "start": 7.2988,
+      "end": 7.4607,
+      "beat_idx": 0
+    },
+    {
+      "text": "मत",
+      "start": 7.6768,
+      "end": 8.012,
+      "beat_idx": 0
+    },
+    {
+      "text": "करो!",
+      "start": 8.149,
+      "end": 8.3436,
+      "beat_idx": 0
+    },
+    {
+      "text": "3,548",
+      "start": 8.4036,
+      "end": 8.5601,
+      "beat_idx": 1
+    },
+    {
+      "text": "Graduate",
+      "start": 8.8307,
+      "end": 9.1678,
+      "beat_idx": 1
+    },
+    {
+      "text": "Posts",
+      "start": 9.3423,
+      "end": 9.6523,
+      "beat_idx": 1
+    },
+    {
+      "text": "के",
+      "start": 9.9927,
+      "end": 10.4598,
+      "beat_idx": 1
+    },
+    {
+      "text": "लिए",
+      "start": 10.7027,
+      "end": 10.9565,
+      "beat_idx": 1
+    },
+    {
+      "text": "City",
+      "start": 11.0244,
+      "end": 11.2525,
+      "beat_idx": 1
+    },
+    {
+      "text": "Slip",
+      "start": 11.4604,
+      "end": 11.7603,
+      "beat_idx": 1
+    },
+    {
+      "text": "~13",
+      "start": 11.9523,
+      "end": 12.3465,
+      "beat_idx": 1
+    },
+    {
+      "text": "Dec",
+      "start": 12.5276,
+      "end": 12.9519,
+      "beat_idx": 1
+    },
+    {
+      "text": "और",
+      "start": 13.1782,
+      "end": 13.4394,
+      "beat_idx": 1
+    },
+    {
+      "text": "Admit",
+      "start": 13.6594,
+      "end": 13.9471,
+      "beat_idx": 1
+    },
+    {
+      "text": "Card",
+      "start": 14.1848,
+      "end": 14.614,
+      "beat_idx": 1
+    },
+    {
+      "text": "~19",
+      "start": 14.8903,
+      "end": 15.147,
+      "beat_idx": 1
+    },
+    {
+      "text": "Dec",
+      "start": 15.5001,
+      "end": 15.8464,
+      "beat_idx": 1
+    },
+    {
+      "text": "के",
+      "start": 15.9932,
+      "end": 16.1986,
+      "beat_idx": 1
+    },
+    {
+      "text": "आसपास",
+      "start": 16.3172,
+      "end": 16.6493,
+      "beat_idx": 1
+    },
+    {
+      "text": "rrbcdg.gov.in",
+      "start": 16.7887,
+      "end": 16.9776,
+      "beat_idx": 1
+    },
+    {
+      "text": "पर!",
+      "start": 17.1469,
+      "end": 17.5246,
+      "beat_idx": 1
+    },
+    {
+      "text": "अब",
+      "start": 17.8046,
+      "end": 17.9204,
+      "beat_idx": 2
+    },
+    {
+      "text": "High-ROI",
+      "start": 18.2013,
+      "end": 18.6216,
+      "beat_idx": 2
+    },
+    {
+      "text": "Revision",
+      "start": 19.0149,
+      "end": 19.1735,
+      "beat_idx": 2
+    },
+    {
+      "text": "का",
+      "start": 19.5507,
+      "end": 19.8592,
+      "beat_idx": 2
+    },
+    {
+      "text": "Time",
+      "start": 20.0823,
+      "end": 20.2562,
+      "beat_idx": 2
+    },
+    {
+      "text": "है!",
+      "start": 20.4271,
+      "end": 20.7619,
+      "beat_idx": 2
+    },
+    {
+      "text": "90",
+      "start": 21.0167,
+      "end": 21.2307,
+      "beat_idx": 2
+    },
+    {
+      "text": "Minutes",
+      "start": 21.5118,
+      "end": 21.7871,
+      "beat_idx": 2
+    },
+    {
+      "text": "में",
+      "start": 22.1049,
+      "end": 22.3728,
+      "beat_idx": 2
+    },
+    {
+      "text": "100",
+      "start": 22.6279,
+      "end": 22.9406,
+      "beat_idx": 2
+    },
+    {
+      "text": "Questions",
+      "start": 23.2715,
+      "end": 23.5025,
+      "beat_idx": 2
+    },
+    {
+      "text": "और",
+      "start": 23.7349,
+      "end": 24.0321,
+      "beat_idx": 2
+    },
+    {
+      "text": "1/3rd",
+      "start": 24.448,
+      "end": 24.9792,
+      "beat_idx": 2
+    },
+    {
+      "text": "Negative",
+      "start": 25.2114,
+      "end": 25.7155,
+      "beat_idx": 2
+    },
+    {
+      "text": "Marking!",
+      "start": 25.9164,
+      "end": 26.2781,
+      "beat_idx": 2
+    },
+    {
+      "text": "General",
+      "start": 26.3381,
+      "end": 26.7385,
+      "beat_idx": 3
+    },
+    {
+      "text": "Awareness",
+      "start": 26.9263,
+      "end": 27.2919,
+      "beat_idx": 3
+    },
+    {
+      "text": "(40",
+      "start": 27.3604,
+      "end": 27.6729,
+      "beat_idx": 3
+    },
+    {
+      "text": "Qs),",
+      "start": 27.8296,
+      "end": 28.3069,
+      "beat_idx": 3
+    },
+    {
+      "text": "Daily",
+      "start": 28.4175,
+      "end": 28.7025,
+      "beat_idx": 3
+    },
+    {
+      "text": "Mock",
+      "start": 28.8134,
+      "end": 29.0796,
+      "beat_idx": 3
+    },
+    {
+      "text": "Test",
+      "start": 29.1788,
+      "end": 29.3881,
+      "beat_idx": 3
+    },
+    {
+      "text": "और",
+      "start": 29.5105,
+      "end": 29.7853,
+      "beat_idx": 3
+    },
+    {
+      "text": "Time-Trap",
+      "start": 29.8885,
+      "end": 30.1548,
+      "beat_idx": 3
+    },
+    {
+      "text": "Skip",
+      "start": 30.3025,
+      "end": 30.6883,
+      "beat_idx": 3
+    },
+    {
+      "text": "—",
+      "start": 30.7452,
+      "end": 30.9771,
+      "beat_idx": 3
+    },
+    {
+      "text": "ये",
+      "start": 31.0987,
+      "end": 31.5103,
+      "beat_idx": 3
+    },
+    {
+      "text": "Rules",
+      "start": 31.6592,
+      "end": 32.0183,
+      "beat_idx": 3
+    },
+    {
+      "text": "Score",
+      "start": 32.1561,
+      "end": 32.5286,
+      "beat_idx": 3
+    },
+    {
+      "text": "बढ़ाएंगे!",
+      "start": 32.6818,
+      "end": 33.1873,
+      "beat_idx": 3
+    },
+    {
+      "text": "Official",
+      "start": 33.2473,
+      "end": 33.7373,
+      "beat_idx": 4
+    },
+    {
+      "text": "Updates",
+      "start": 33.8956,
+      "end": 34.2636,
+      "beat_idx": 4
+    },
+    {
+      "text": "के",
+      "start": 34.3294,
+      "end": 34.6241,
+      "beat_idx": 4
+    },
+    {
+      "text": "लिए",
+      "start": 34.755,
+      "end": 35.1895,
+      "beat_idx": 4
+    },
+    {
+      "text": "Follow",
+      "start": 35.2559,
+      "end": 35.4067,
+      "beat_idx": 4
+    },
+    {
+      "text": "करके",
+      "start": 35.5171,
+      "end": 35.8031,
+      "beat_idx": 4
+    },
+    {
+      "text": "Comment",
+      "start": 35.9019,
+      "end": 36.2522,
+      "beat_idx": 4
+    },
+    {
+      "text": "करें",
+      "start": 36.3694,
+      "end": 36.6785,
+      "beat_idx": 4
+    },
+    {
+      "text": "NTPC",
+      "start": 36.7923,
+      "end": 37.1528,
+      "beat_idx": 4
+    },
+    {
+      "text": "—",
+      "start": 37.2843,
+      "end": 37.5079,
+      "beat_idx": 4
+    },
+    {
+      "text": "SELECTION",
+      "start": 37.5776,
+      "end": 37.7663,
+      "beat_idx": 4
+    },
+    {
+      "text": "MAFIA",
+      "start": 37.8447,
+      "end": 38.0942,
+      "beat_idx": 4
+    },
+    {
+      "text": "•",
+      "start": 38.2345,
+      "end": 38.6516,
+      "beat_idx": 4
+    },
+    {
+      "text": "Mission",
+      "start": 38.8256,
+      "end": 39.3587,
+      "beat_idx": 4
+    },
+    {
+      "text": "Se",
+      "start": 39.4975,
+      "end": 39.7704,
+      "beat_idx": 4
+    },
+    {
+      "text": "Achievement",
+      "start": 39.8533,
+      "end": 40.3063,
+      "beat_idx": 4
+    },
+    {
+      "text": "Tak!",
+      "start": 40.4954,
+      "end": 40.6075,
+      "beat_idx": 4
+    }
+  ]
+}

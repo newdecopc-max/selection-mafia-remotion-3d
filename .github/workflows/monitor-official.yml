@@ -1,0 +1,28 @@
+name: Official Recruitment Monitor
+
+on:
+  schedule:
+    - cron: "30 3,13 * * *" # 09:00 IST & 18:30 IST daily
+  workflow_dispatch:
+
+jobs:
+  scan-portals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Lightweight Scraper Deps
+        run: pip install requests
+
+      - name: Scan Official Portals
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/monitor_official.py
